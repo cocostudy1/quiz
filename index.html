@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ココスタディクイズ</title>
+    <!-- Google Fonts（これ1行入れるだけでOK） -->
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=M+PLUS+Rounded+1c:wght@800&family=Zen+Maru+Gothic:wght@900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- トップ画面 -->
+    <div id="topScreen" class="screen active">
+        <div class="container">
+            <h1>ココスタディクイズ</h1>
+            <p class="subtitle">カテゴリを選んでクイズに挑戦しよう！</p>
+            <div class="categories">
+                <button class="category-btn" data-category="社会人マナー">
+                    <span class="category-icon">📚</span>
+                    <span class="category-name">社会人マナー</span>
+                </button>
+                <button class="category-btn" data-category="職場マナー">
+                    <span class="category-icon">🌍</span>
+                    <span class="category-name">職場マナー</span>
+                </button>
+                <button class="category-btn" data-category="大人のマナー">
+                    <span class="category-icon">🔢</span>
+                    <span class="category-name">大人のマナー</span>
+                </button>
+                <button class="category-btn" data-category="中学生の常識">
+                    <span class="category-icon">📖</span>
+                    <span class="category-name">中学生の常識</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- クイズ画面 -->
+    <div id="quizScreen" class="screen">
+        <div class="container">
+            <div class="quiz-header">
+                <h2 id="categoryTitle"></h2>
+                <div class="progress">
+                    <span id="questionNumber"></span>
+                </div>
+            </div>
+            
+            <div class="quiz-content">
+                <h3 id="questionText"></h3>
+                <div class="options" id="optionsContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 結果表示画面 -->
+    <div id="resultScreen" class="screen">
+        <div class="container">
+            <div class="result-content">
+                <h2>問題の結果</h2>
+                <div id="resultDetail"></div>
+                <button id="nextBtn" class="btn-primary">次の問題へ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 最終結果画面 -->
+    <div id="finalScreen" class="screen">
+        <div class="container">
+            <div class="final-content">
+                <h2>クイズ完了！</h2>
+                <div class="score-display">
+                    <div class="score-number" id="scoreNumber"></div>
+                    <div class="score-percentage" id="scorePercentage"></div>
+                </div>
+                <div class="score-comment" id="scoreComment"></div>
+                <button id="restartBtn" class="btn-primary">トップに戻る</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
